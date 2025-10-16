@@ -1,0 +1,12 @@
+# This file is used for testing and development. See
+# https://caremad.io/posts/2013/07/setup-vs-requirement/
+
+# Install this package
+-e .
+
+# Install testing / development requirements
+pytest
+mock
+six
+
+# For versions before Python 3.3, add `ipaddress`
