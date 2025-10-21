@@ -13,7 +13,7 @@ from six import text_type
 from .exceptions import SSRFProtectException
 
 
-class SSRFProtect(object):
+class SSRFProtect():
     """
     This class exposes only one static method which validates URLs
 
