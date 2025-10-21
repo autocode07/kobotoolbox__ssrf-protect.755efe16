@@ -68,7 +68,6 @@ class SSRFProtect(object):
         """
 
         ip_address_ = cls._get_ip_address(url)
-        denied_ip_addresses = options.get('denied_ip_addresses', [])
         if len(denied_ip_addresses) > 0 and \
                 text_type(ip_address_) in denied_ip_addresses:
             raise SSRFProtectException('URL {url} is not allowed because it resolves '
