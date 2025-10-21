@@ -21,6 +21,7 @@ class SSRFProtect(object):
     and https://www.npmjs.com/package/request-filtering-agent
     """
     def __init__(self):
+        """TODO: Implement this function"""
         pass
 
     @staticmethod
