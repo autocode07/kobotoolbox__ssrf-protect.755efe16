@@ -20,8 +20,6 @@ class SSRFProtect(object):
     Inspired by https://github.com/robinhood/thorn/blob/master/thorn/validators.py
     and https://www.npmjs.com/package/request-filtering-agent
     """
-    def __init__(self):
-        pass
 
     @staticmethod
     def __is_internal_address(ip_address_):
@@ -32,6 +30,8 @@ class SSRFProtect(object):
             ip_address_.is_multicast,
             ip_address_.is_link_local,
         ])
+    def __init__(self):
+        pass
 
     @staticmethod
     def _get_ip_address(url):
