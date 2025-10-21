@@ -79,8 +79,4 @@ class SSRFProtect(object):
                 text_type(ip_address_) in allowed_ip_addresses:
             return
 
-        if cls.__is_internal_address(ip_address_):
-            raise SSRFProtectException('URL {url} is not allowed because it resolves '
-                                       'to a private IP address'.format(url=url))
-
         return
